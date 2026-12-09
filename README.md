@@ -188,7 +188,7 @@ The frontend provides a simple UI to:
 
 ## Packages Used
 
-- **[@trustline.id/evmsdk](https://www.npmjs.com/package/@trustline.id/evmsdk)**: Smart contract SDK for Trustline integration
+- **[@trustline.id/evmsdk](https://www.npmjs.com/package/@trustline.id/evmsdk)**: Smart contract SDK for Trustline integration, pinned to `1.0.7`: later releases need a Validation Engine upgrade that is not deployed yet. The highest compatible release for each chain is listed on the Supported Blockchains page of the Trustline documentation.
 - **[@trustline.id/websdk](https://www.npmjs.com/package/@trustline.id/websdk)**: Frontend SDK for Trustline integration
 - **ethers.js**: Ethereum library for contract interactions
 - **React + Vite**: Modern frontend framework
